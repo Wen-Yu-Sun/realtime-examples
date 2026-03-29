@@ -15,3 +15,4 @@ class_name = "LiveStore"
 [[migrations]]
 tag = "v1"
 new_classes = ["LiveStore"]
+new_sqlite_classes = ["LiveStore"]
