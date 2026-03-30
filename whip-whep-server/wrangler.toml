@@ -9,10 +9,13 @@ CALLS_APP_ID = "<TBD>"
 CALLS_APP_SECRET = "<TBD>"
 
 [[durable_objects.bindings]]
-name = "LIVE_STORE"
-class_name = "LiveStore"
+name = "WHIP_SESSIONS"
+class_name = "WhipSession"
 
-[[migrations]]
+[[durable_objects.bindings]]
+name = "WHEP_SESSIONS"
+class_name = "WhepSession"
+
+[migrations]
 tag = "v1"
-new_classes = ["LiveStore"]
-new_sqlite_classes = ["LiveStore"]
+new_classes = ["WhipSession", "WhepSession"]
